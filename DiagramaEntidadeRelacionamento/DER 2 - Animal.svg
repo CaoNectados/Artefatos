@@ -1,0 +1,801 @@
+<?xml version="1.0" standalone="no"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg width="2038.62px" height="1441.45px"
+        style="transform-origin: 0px 0px 0px;" version="1.1"
+        xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><style xmlns="http://www.w3.org/2000/svg" type="text/css"><![CDATA[
+        * {
+            text-rendering: geometricprecision !important;
+        }
+        ]]><![CDATA[@font-face {
+  font-family: 'Arial';
+  font-style: normal;
+  font-weight: 400;
+  src: url("https://mirostatic.com/app/static/c82745469cf22727.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Arial';
+  font-style: italic;
+  font-weight: 400;
+  src: url("https://mirostatic.com/app/static/85b5679bd9ca4dc6.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Arial';
+  font-style: normal;
+  font-weight: 700;
+  src: url("https://mirostatic.com/app/static/b157b39f41cffc87.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Arial';
+  font-style: italic;
+  font-weight: 700;
+  src: url("https://mirostatic.com/app/static/c9083158d2c04912.woff2") format('woff2');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans Hebrew';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Noto Sans Hebrew Regular'), local('Noto Sans Hebrew-Regular'), url("https://mirostatic.com/app/static/7ebe1dcf0343326c.woff2") format('woff2'), url("https://mirostatic.com/app/static/6c11f037d6968262.woff") format('woff');
+}
+@font-face {
+  font-family: 'Noto Sans Hebrew';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Noto Sans Hebrew Bold'), local('Noto Sans Hebrew-Bold'), url("https://mirostatic.com/app/static/d2883e2f177d0dad.woff2") format('woff2'), url("https://mirostatic.com/app/static/8546991909eadbc9.woff") format('woff');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Noto Sans'), local('NotoSans'), url("https://mirostatic.com/app/static/a73798e3d459e1bc.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 400;
+  src: local('Noto Sans Italic'), local('NotoSans-Italic'), url("https://mirostatic.com/app/static/a8edd710f88715d4.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 500;
+  src: local('Noto Sans Medium'), local('NotoSans-Medium'), url("https://mirostatic.com/app/static/006d7e33e60b9e12.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 500;
+  src: local('Noto Sans Medium Italic'), local('NotoSans-MediumItalic'), url("https://mirostatic.com/app/static/31387059566a3171.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 600;
+  src: local('Noto Sans SemiBold'), local('NotoSans-SemiBold'), url("https://mirostatic.com/app/static/526dd53b40975c37.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 600;
+  src: local('Noto Sans SemiBold Italic'), local('NotoSans-SemiBoldItalic'), url("https://mirostatic.com/app/static/e73d4fdd87d7e319.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Noto Sans Bold'), local('NotoSans-Bold'), url("https://mirostatic.com/app/static/9f11d6779c14d2bc.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: italic;
+  font-weight: 700;
+  src: local('Noto Sans Bold Italic'), local('NotoSans-BoldItalic'), url("https://mirostatic.com/app/static/888e13e017cedc15.woff2") format('woff2');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans JP';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Noto Sans Japanese Regular'), local('Noto Sans Japanese-Regular'), url("https://mirostatic.com/app/static/9320b3c07ab79383.woff2") format('woff2'), url("https://mirostatic.com/app/static/a43be2cbcfc0b250.woff") format('woff');
+}
+@font-face {
+  font-family: 'Noto Sans JP';
+  font-style: normal;
+  font-weight: 700;
+  src: local('Noto Sans Japanese Bold'), local('Noto Sans Japanese-Bold'), url("https://mirostatic.com/app/static/7ab032c73212439f.woff2") format('woff2'), url("https://mirostatic.com/app/static/29f177f4466bd7a1.woff") format('woff');
+}
+]]><![CDATA[@font-face {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 400;
+  src: local(''), url("https://mirostatic.com/app/static/7a5b625774730d22.woff2") format('woff2'), url("https://mirostatic.com/app/static/2d84dc606f1fb88e.woff") format('woff');
+}
+@font-face {
+  font-family: 'Noto Sans KR';
+  font-style: normal;
+  font-weight: 700;
+  src: local(''), url("https://mirostatic.com/app/static/fa5a3d9073cdd58f.woff2") format('woff2'), url("https://mirostatic.com/app/static/7ded243557c83342.woff") format('woff');
+}
+]]><![CDATA[@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/800985e1502d12bf.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/d8a7ca42a20caea5.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/3cc74c1d3919bd5c.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/f0481285dc248cf0.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/2f5e8dcf6e47bf00.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/0e625f45b71a26f1.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'OpenSans';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("https://mirostatic.com/app/static/645c27eb7d93eca8.woff2") format('woff2');
+}
+]]></style></defs><rect id="svg-board-background-color" width="100%" height="100%" fill="#f2f2f2"></rect><g data-widget-id="3458764685908015815"><g width="16362.41px" height="4896.6px"  transform="translate(-2976.87, -174.75) scale(1) rotate(0, 8181.205, 2448.3)"><svg
+	width="16362.407531768986"
+	height="4896.595970778721"
+	style="width:16362.407531768986px; height: 4896.595970778721px;"
+	class="diagram-widget"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1463681393411">
+		<rect x="0" y="0" width="16362.407531768986" height="4896.595970778721" rx="0" ry="0"></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			fill="#ffffff"
+			fill-opacity="1"
+			x="0"
+			y="0"
+			width="16362.407531768986"
+			height="4896.595970778721"
+			rx="0"
+			ry="0"
+			clip-path="url(#1463681393411)"
+		></rect>
+	</g>
+	
+	<g transform="translate(0, 0)">
+		<text x="0" y="14" font-size="14"></text>
+	</g>
+</svg>
+</g></g><g data-widget-id="3458764685908015818"><image href="data:image/svg+xml;utf8,%3Csvg%0A%09width%3D%222038.6234115984564%22%0A%09height%3D%221441.4508970898175%22%0A%09shape-border-width%3D%22shape-background%22%0A%09style%3D%22width%3A2038.6234115984564px%3B%20height%3A%201441.4508970898175px%3B%22%0A%09class%3D%22shape-background%22%0A%09preserveAspectRatio%3D%22none%22%0A%09version%3D%221.1%22%0A%09xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%0A%3E%0A%09%3CclipPath%20id%3D%22767705238045%22%3E%0A%09%09%3Crect%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%222038.6234115984564%22%0A%09%09%09height%3D%221441.4508970898175%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2FclipPath%3E%0A%09%3Cg%20id%3D%22Page-1%22%20stroke%3D%22none%22%20stroke-width%3D%220%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%0A%09%09%3Crect%0A%09%09%09class%3D%22shape-element%20shape-element-rect%22%0A%09%09%09stroke%3D%22%23000000%22%0A%09%09%09stroke-width%3D%220%22%0A%09%09%09stroke-dasharray%3D%22%22%0A%09%09%09stroke-opacity%3D%22%22%0A%09%09%09fill%3D%22%23ffffff%22%0A%09%09%09fill-opacity%3D%22%22%0A%09%09%09x%3D%220%22%0A%09%09%09y%3D%220%22%0A%09%09%09width%3D%222038.6234115984564%22%0A%09%09%09height%3D%221441.4508970898175%22%0A%09%09%09rx%3D%220%22%0A%09%09%09ry%3D%220%22%0A%09%09%09clip-path%3D%22url(%23767705238045)%22%0A%09%09%3E%3C%2Frect%3E%0A%09%3C%2Fg%3E%0A%3C%2Fsvg%3E%0A" width="2038.62px" height="1441.45px" data-frame="true" preserveAspectRatio="none" data-frame-id="3458764685908015818" transform="translate(0, 0) scale(1) rotate(0, 1019.31, 720.725)" /></g><g data-widget-id="3458764693328072509"><g width="758px" height="198px"  transform="translate(109.6, 50.44) scale(1) rotate(0, 379, 99)"><g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #ffffff;fill-opacity: 1"><rect x="0" y="0" width="758" height="198" rx="8" /></g></g><g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><rect x="0" y="0" width="758" height="51" /></g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #d7ffb5;fill-opacity: 1"><path d="M 1 50 L1,8A7,7,0,0,1,7.999999999999999,1 L 750 1 A7,7,0,0,1,757,7.999999999999999 L 757 50 Z Z"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 190 51 L 190 198"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 474 51 L 474 198"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 0 51 L 758 51"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 9)"><clipPath id="stencil-text-clip-1154"><rect x="0" y="0" width="726" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1154)"><text xml:space="preserve" x="297.9755859375" y="30" width="130.048828125" textLength="130.048828125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >ESPECIE</text></g></g><g transform="translate(10, 59)"><clipPath id="stencil-text-clip-1155"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1155)"><text xml:space="preserve" x="64.990234375" y="30" width="40.01953125" textLength="40.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >PK</text></g></g><g transform="translate(199, 59)"><clipPath id="stencil-text-clip-1156"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1156)"><text xml:space="preserve" x="60.78125" y="30" width="143.4375" textLength="143.4375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >especie_id</text></g></g><g transform="translate(483, 59)"><clipPath id="stencil-text-clip-1157"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1157)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 108)"><clipPath id="stencil-text-clip-1158"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1158)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 108)"><clipPath id="stencil-text-clip-1159"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1159)"><text xml:space="preserve" x="94.97802734375" y="30" width="75.0439453125" textLength="75.0439453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >nome</text></g></g><g transform="translate(483, 108)"><clipPath id="stencil-text-clip-1160"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1160)"><text xml:space="preserve" x="46.07421875" y="30" width="172.8515625" textLength="172.8515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Varchar(100)</text></g></g><g transform="translate(10, 157)"><clipPath id="stencil-text-clip-1161"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1161)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 157)"><clipPath id="stencil-text-clip-1162"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1162)"><text xml:space="preserve" x="100.8154296875" y="30" width="63.369140625" textLength="63.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >ativo</text></g></g><g transform="translate(483, 157)"><clipPath id="stencil-text-clip-1163"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1163)"><text xml:space="preserve" x="77.451171875" y="30" width="110.09765625" textLength="110.09765625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Boolean</text></g></g></g></g><g data-widget-id="3458764693328072500"><g width="758px" height="835px"  transform="translate(1109.07, 57.24) scale(1) rotate(0, 379, 417.5)"><g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #ffffff;fill-opacity: 1"><rect x="0" y="0" width="758" height="835" rx="8" /></g></g><g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><rect x="0" y="0" width="758" height="51" /></g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #d7ffb5;fill-opacity: 1"><path d="M 1 50 L1,8A7,7,0,0,1,7.999999999999999,1 L 750 1 A7,7,0,0,1,757,7.999999999999999 L 757 50 Z Z"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 190 51 L 190 835"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 474 51 L 474 835"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 0 51 L 758 51"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 9)"><clipPath id="stencil-text-clip-1164"><rect x="0" y="0" width="726" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1164)"><text xml:space="preserve" x="307.15283203125" y="30" width="111.6943359375" textLength="111.6943359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >ANIMAL</text></g></g><g transform="translate(10, 59)"><clipPath id="stencil-text-clip-1165"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1165)"><text xml:space="preserve" x="64.990234375" y="30" width="40.01953125" textLength="40.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >PK</text></g></g><g transform="translate(199, 59)"><clipPath id="stencil-text-clip-1166"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1166)"><text xml:space="preserve" x="68.2958984375" y="30" width="128.408203125" textLength="128.408203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >animal_id</text></g></g><g transform="translate(483, 59)"><clipPath id="stencil-text-clip-1167"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1167)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 108)"><clipPath id="stencil-text-clip-1168"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1168)"><text xml:space="preserve" x="65.83251953125" y="30" width="38.3349609375" textLength="38.3349609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >FK</text></g></g><g transform="translate(199, 108)"><clipPath id="stencil-text-clip-1169"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1169)"><text xml:space="preserve" x="60.78857421875" y="30" width="143.4228515625" textLength="143.4228515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >protetor_id</text></g></g><g transform="translate(483, 108)"><clipPath id="stencil-text-clip-1170"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1170)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 157)"><clipPath id="stencil-text-clip-1171"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1171)"><text xml:space="preserve" x="65.83251953125" y="30" width="38.3349609375" textLength="38.3349609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >FK</text></g></g><g transform="translate(199, 157)"><clipPath id="stencil-text-clip-1172"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1172)"><text xml:space="preserve" x="83.30322265625" y="30" width="98.3935546875" textLength="98.3935546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >raca_id</text></g></g><g transform="translate(483, 157)"><clipPath id="stencil-text-clip-1173"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1173)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 206)"><clipPath id="stencil-text-clip-1174"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1174)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 206)"><clipPath id="stencil-text-clip-1175"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1175)"><text xml:space="preserve" x="94.97802734375" y="30" width="75.0439453125" textLength="75.0439453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >nome</text></g></g><g transform="translate(483, 206)"><clipPath id="stencil-text-clip-1176"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1176)"><text xml:space="preserve" x="46.07421875" y="30" width="172.8515625" textLength="172.8515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Varchar(120)</text></g></g><g transform="translate(10, 255)"></g><g transform="translate(199, 255)"><clipPath id="stencil-text-clip-1177"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1177)"><text xml:space="preserve" x="79.96337890625" y="30" width="105.0732421875" textLength="105.0732421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >dt_nasc</text></g></g><g transform="translate(483, 255)"><clipPath id="stencil-text-clip-1178"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1178)"><text xml:space="preserve" x="100.8154296875" y="30" width="63.369140625" textLength="63.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Date</text></g></g><g transform="translate(10, 304)"><clipPath id="stencil-text-clip-1179"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1179)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 304)"><clipPath id="stencil-text-clip-1180"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1180)"><text xml:space="preserve" x="100.8154296875" y="30" width="63.369140625" textLength="63.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >sexo</text></g></g><g transform="translate(483, 304)"><clipPath id="stencil-text-clip-1181"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1181)"><text xml:space="preserve" x="93.3154296875" y="30" width="78.369140625" textLength="78.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Enum</text></g></g><g transform="translate(10, 353)"><clipPath id="stencil-text-clip-1182"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1182)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 353)"><clipPath id="stencil-text-clip-1183"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1183)"><text xml:space="preserve" x="98.310546875" y="30" width="68.37890625" textLength="68.37890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >porte</text></g></g><g transform="translate(483, 353)"><clipPath id="stencil-text-clip-1184"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1184)"><text xml:space="preserve" x="93.3154296875" y="30" width="78.369140625" textLength="78.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Enum</text></g></g><g transform="translate(10, 402)"><clipPath id="stencil-text-clip-1185"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1185)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 402)"><clipPath id="stencil-text-clip-1186"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1186)"><text xml:space="preserve" x="92.48046875" y="30" width="80.0390625" textLength="80.0390625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >status</text></g></g><g transform="translate(483, 402)"><clipPath id="stencil-text-clip-1187"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1187)"><text xml:space="preserve" x="93.3154296875" y="30" width="78.369140625" textLength="78.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Enum</text></g></g><g transform="translate(10, 451)"></g><g transform="translate(199, 451)"><clipPath id="stencil-text-clip-1188"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1188)"><text xml:space="preserve" x="68.30322265625" y="30" width="128.3935546875" textLength="128.3935546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >descricao</text></g></g><g transform="translate(483, 451)"><clipPath id="stencil-text-clip-1189"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1189)"><text xml:space="preserve" x="104.990234375" y="30" width="55.01953125" textLength="55.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Text</text></g></g><g transform="translate(10, 500)"><clipPath id="stencil-text-clip-1190"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1190)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 500)"><clipPath id="stencil-text-clip-1191"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1191)"><text xml:space="preserve" x="72.4560546875" y="30" width="120.087890625" textLength="120.087890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >vacinado</text></g></g><g transform="translate(483, 500)"><clipPath id="stencil-text-clip-1192"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1192)"><text xml:space="preserve" x="77.451171875" y="30" width="110.09765625" textLength="110.09765625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Boolean</text></g></g><g transform="translate(10, 549)"><clipPath id="stencil-text-clip-1193"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1193)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 549)"><clipPath id="stencil-text-clip-1194"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1194)"><text xml:space="preserve" x="74.96826171875" y="30" width="115.0634765625" textLength="115.0634765625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >castrado</text></g></g><g transform="translate(483, 549)"><clipPath id="stencil-text-clip-1195"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1195)"><text xml:space="preserve" x="77.451171875" y="30" width="110.09765625" textLength="110.09765625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Boolean</text></g></g><g transform="translate(10, 598)"></g><g transform="translate(199, 598)"><clipPath id="stencil-text-clip-1196"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1196)"><text xml:space="preserve" x="28.28369140625" y="30" width="208.4326171875" textLength="208.4326171875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >comportamento</text></g></g><g transform="translate(483, 598)"><clipPath id="stencil-text-clip-1197"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1197)"><text xml:space="preserve" x="93.3154296875" y="30" width="78.369140625" textLength="78.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Enum</text></g></g><g transform="translate(10, 647)"></g><g transform="translate(199, 647)"><clipPath id="stencil-text-clip-1198"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1198)"><text xml:space="preserve" x="27.43408203125" y="30" width="210.1318359375" textLength="210.1318359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >historico_saude</text></g></g><g transform="translate(483, 647)"><clipPath id="stencil-text-clip-1199"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1199)"><text xml:space="preserve" x="104.990234375" y="30" width="55.01953125" textLength="55.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Text</text></g></g><g transform="translate(10, 696)"><clipPath id="stencil-text-clip-1200"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1200)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 696)"><clipPath id="stencil-text-clip-1201"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1201)"><text xml:space="preserve" x="62.4658203125" y="30" width="140.068359375" textLength="140.068359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >criado_em</text></g></g><g transform="translate(483, 696)"><clipPath id="stencil-text-clip-1202"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1202)"><text xml:space="preserve" x="58.876953125" y="30" width="147.24609375" textLength="147.24609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Timestamp</text></g></g><g transform="translate(10, 745)"></g><g transform="translate(199, 745)"><clipPath id="stencil-text-clip-1203"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1203)"><text xml:space="preserve" x="34.93408203125" y="30" width="195.1318359375" textLength="195.1318359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >atualizado_em</text></g></g><g transform="translate(483, 745)"><clipPath id="stencil-text-clip-1204"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1204)"><text xml:space="preserve" x="58.876953125" y="30" width="147.24609375" textLength="147.24609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Timestamp</text></g></g><g transform="translate(10, 794)"></g><g transform="translate(199, 794)"><clipPath id="stencil-text-clip-1205"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1205)"><text xml:space="preserve" x="45.7666015625" y="30" width="173.466796875" textLength="173.466796875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >deletado_em</text></g></g><g transform="translate(483, 794)"><clipPath id="stencil-text-clip-1206"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1206)"><text xml:space="preserve" x="58.876953125" y="30" width="147.24609375" textLength="147.24609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Timestamp</text></g></g></g></g><g data-widget-id="3458764693328072512"><g width="43.63px" height="20px"  transform="translate(421.89, 248.44) scale(1.5714285714285714) rotate(0, 21.815, 10)"><svg
+	width="43.63"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:43.63px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1357681406346">
+		<rect
+			x="0"
+			y="0"
+			width="43.63"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="43.63"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#1357681406346)"
+		></rect>
+	</g>
+</svg>
+</g><g width="68.56142857142858px" height="31.428571428571427px"  transform="translate(421.89, 248.44) rotate(0, 34.28071428571429, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="8.245002702735274" y="22" width="52.07392883300781" textLength="52.07392883300781" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(1, 1)</text></g></g></g><g data-widget-id="3458764693328072511"><g width="43.03px" height="20px"  transform="translate(422.84, 326.83) scale(1.5714285714285714) rotate(0, 21.515, 10)"><svg
+	width="43.03"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:43.03px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="40812678291">
+		<rect
+			x="0"
+			y="0"
+			width="43.03"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="43.03"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#40812678291)"
+		></rect>
+	</g>
+</svg>
+</g><g width="67.61857142857143px" height="31.428571428571427px"  transform="translate(422.84, 326.83) rotate(0, 33.809285714285714, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="5.1174405124371845" y="22" width="57.37591770717076" textLength="57.37591770717076" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(0, N)</text></g></g></g><g data-widget-id="3458764693328072513"><g width="241.47px" height="12.35px"  transform="translate(867.6, 475.74) scale(1) rotate(0, 120.735, 6.175)"><path stroke-linecap="butt" 
+            stroke="#1a1a1a" stroke-width="2" fill="transparent"
+            d="M 0 12.35095787287446 L 114.56167204237272 12.35095787287446 Q 120.73715097880995 12.35095787287446 120.73715097880995 6.17547893643723 L 120.73715097880995 6.17547893643723 Q 120.73715097880995 0 126.91262991524718 0 L 241.4743019576199 0" /></g></g><g data-widget-id="3458764693328072510"><g width="0px" height="115.15px"  transform="translate(488.6, 248.44) scale(1) rotate(0, 0, 57.575)"><path stroke-linecap="butt" 
+            stroke="#1a1a1a" stroke-width="2" fill="transparent"
+            d="M 3.637978807091713e-12 115.1518039809348 L 3.637978807091713e-12 57.57590199046922 Q 3.637978807091713e-12 57.5759019904674 1.8189894035458565e-12 57.5759019904674 L 1.8189894035458565e-12 57.5759019904674 Q 0 57.5759019904674 0 57.57590199046558 L 0 0" /></g></g><g data-widget-id="3458764693328072508"><g width="758px" height="247px"  transform="translate(109.6, 363.59) scale(1) rotate(0, 379, 123.5)"><g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #ffffff;fill-opacity: 1"><rect x="0" y="0" width="758" height="247" rx="8" /></g></g><g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><rect x="0" y="0" width="758" height="51" /></g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #d7ffb5;fill-opacity: 1"><path d="M 1 50 L1,8A7,7,0,0,1,7.999999999999999,1 L 750 1 A7,7,0,0,1,757,7.999999999999999 L 757 50 Z Z"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 190 51 L 190 247"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 474 51 L 474 247"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 0 51 L 758 51"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 9)"><clipPath id="stencil-text-clip-1207"><rect x="0" y="0" width="726" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1207)"><text xml:space="preserve" x="321.3251953125" y="30" width="83.349609375" textLength="83.349609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >RACA</text></g></g><g transform="translate(10, 59)"><clipPath id="stencil-text-clip-1208"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1208)"><text xml:space="preserve" x="64.990234375" y="30" width="40.01953125" textLength="40.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >PK</text></g></g><g transform="translate(199, 59)"><clipPath id="stencil-text-clip-1209"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1209)"><text xml:space="preserve" x="83.30322265625" y="30" width="98.3935546875" textLength="98.3935546875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >raca_id</text></g></g><g transform="translate(483, 59)"><clipPath id="stencil-text-clip-1210"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1210)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 108)"><clipPath id="stencil-text-clip-1211"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1211)"><text xml:space="preserve" x="65.83251953125" y="30" width="38.3349609375" textLength="38.3349609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >FK</text></g></g><g transform="translate(199, 108)"><clipPath id="stencil-text-clip-1212"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1212)"><text xml:space="preserve" x="60.78125" y="30" width="143.4375" textLength="143.4375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >especie_id</text></g></g><g transform="translate(483, 108)"><clipPath id="stencil-text-clip-1213"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1213)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 157)"><clipPath id="stencil-text-clip-1214"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1214)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 157)"><clipPath id="stencil-text-clip-1215"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1215)"><text xml:space="preserve" x="94.97802734375" y="30" width="75.0439453125" textLength="75.0439453125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >nome</text></g></g><g transform="translate(483, 157)"><clipPath id="stencil-text-clip-1216"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1216)"><text xml:space="preserve" x="46.07421875" y="30" width="172.8515625" textLength="172.8515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Varchar(100)</text></g></g><g transform="translate(10, 206)"><clipPath id="stencil-text-clip-1217"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1217)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 206)"><clipPath id="stencil-text-clip-1218"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1218)"><text xml:space="preserve" x="100.8154296875" y="30" width="63.369140625" textLength="63.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >ativo</text></g></g><g transform="translate(483, 206)"><clipPath id="stencil-text-clip-1219"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1219)"><text xml:space="preserve" x="77.451171875" y="30" width="110.09765625" textLength="110.09765625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Boolean</text></g></g></g></g><g data-widget-id="3458764693328072515"><g width="42.45px" height="20px"  transform="translate(1042.36, 437.75) scale(1.5714285714285714) rotate(0, 21.225, 10)"><svg
+	width="42.45"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:42.45px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1680098022853">
+		<rect
+			x="0"
+			y="0"
+			width="42.45"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="42.45"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#1680098022853)"
+		></rect>
+	</g>
+</svg>
+</g><g width="66.70714285714286px" height="31.428571428571427px"  transform="translate(1042.36, 437.75) rotate(0, 33.35357142857143, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="4.668942106970228" y="22" width="57.37591770717076" textLength="57.37591770717076" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(0, N)</text></g></g></g><g data-widget-id="3458764693328072514"><g width="37.3px" height="20px"  transform="translate(867.6, 487.6) scale(1.5714285714285714) rotate(0, 18.65, 10)"><svg
+	width="37.3"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:37.3px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="596055852458">
+		<rect
+			x="0"
+			y="0"
+			width="37.3"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="37.3"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#596055852458)"
+		></rect>
+	</g>
+</svg>
+</g><g width="58.61428571428571px" height="31.428571428571427px"  transform="translate(867.6, 487.6) rotate(0, 29.307142857142853, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="3.2679884921033917" y="22" width="52.07392883300781" textLength="52.07392883300781" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(1, 1)</text></g></g></g><g data-widget-id="3458764693328072527"><g width="241.47px" height="88.68px"  transform="translate(867.6, 720.74) scale(1) rotate(0, 120.735, 44.34)"><path stroke-linecap="butt" 
+            stroke="#1a1a1a" stroke-width="2" fill="transparent"
+            d="M 241.47430195762354 0 L 128.7371509788136 0 Q 120.73715097881359 0 120.73715097881359 8 L 120.73715097881359 80.68334874977472 Q 120.73715097881359 88.68334874977472 112.73715097881359 88.68334874977472 L 0 88.68334874977472" /></g></g><g data-widget-id="3458764693328072504"><g width="758px" height="247px"  transform="translate(109.6, 635.92) scale(1) rotate(0, 379, 123.5)"><g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #ffffff;fill-opacity: 1"><rect x="0" y="0" width="758" height="247" rx="8" /></g></g><g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><rect x="0" y="0" width="758" height="51" /></g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #d7ffb5;fill-opacity: 1"><path d="M 1 50 L1,8A7,7,0,0,1,7.999999999999999,1 L 750 1 A7,7,0,0,1,757,7.999999999999999 L 757 50 Z Z"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 190 51 L 190 247"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 474 51 L 474 247"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 0 51 L 758 51"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 9)"><clipPath id="stencil-text-clip-1220"><rect x="0" y="0" width="726" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1220)"><text xml:space="preserve" x="246.310546875" y="30" width="233.37890625" textLength="233.37890625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >ANIMAL_TRACO</text></g></g><g transform="translate(10, 59)"><clipPath id="stencil-text-clip-1221"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1221)"><text xml:space="preserve" x="64.990234375" y="30" width="40.01953125" textLength="40.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >PK</text></g></g><g transform="translate(199, 59)"><clipPath id="stencil-text-clip-1222"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1222)"><text xml:space="preserve" x="26.6064453125" y="30" width="211.787109375" textLength="211.787109375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >animal_traco_id</text></g></g><g transform="translate(483, 59)"><clipPath id="stencil-text-clip-1223"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1223)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 108)"><clipPath id="stencil-text-clip-1224"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1224)"><text xml:space="preserve" x="65.83251953125" y="30" width="38.3349609375" textLength="38.3349609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >FK</text></g></g><g transform="translate(199, 108)"><clipPath id="stencil-text-clip-1225"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1225)"><text xml:space="preserve" x="68.2958984375" y="30" width="128.408203125" textLength="128.408203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >animal_id</text></g></g><g transform="translate(483, 108)"><clipPath id="stencil-text-clip-1226"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1226)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 157)"><clipPath id="stencil-text-clip-1227"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1227)"><text xml:space="preserve" x="65.83251953125" y="30" width="38.3349609375" textLength="38.3349609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >FK</text></g></g><g transform="translate(199, 157)"><clipPath id="stencil-text-clip-1228"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1228)"><text xml:space="preserve" x="79.1357421875" y="30" width="106.728515625" textLength="106.728515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >traco_id</text></g></g><g transform="translate(483, 157)"><clipPath id="stencil-text-clip-1229"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1229)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 206)"><clipPath id="stencil-text-clip-1230"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1230)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 206)"><clipPath id="stencil-text-clip-1231"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1231)"><text xml:space="preserve" x="71.61376953125" y="30" width="121.7724609375" textLength="121.7724609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >opcao_id</text></g></g><g transform="translate(483, 206)"><clipPath id="stencil-text-clip-1232"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1232)"><text xml:space="preserve" x="46.07421875" y="30" width="172.8515625" textLength="172.8515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Varchar(200)</text></g></g></g></g><g data-widget-id="3458764693328072528"><g width="41.66px" height="20px"  transform="translate(1043.6, 685.31) scale(1.5714285714285714) rotate(0, 20.83, 10)"><svg
+	width="41.66"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:41.66px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="352063048613">
+		<rect
+			x="0"
+			y="0"
+			width="41.66"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="41.66"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#352063048613)"
+		></rect>
+	</g>
+</svg>
+</g><g width="65.46571428571428px" height="31.428571428571427px"  transform="translate(1043.6, 685.31) rotate(0, 32.73285714285714, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="6.69655992067422" y="22" width="52.07392883300781" textLength="52.07392883300781" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(1, 1)</text></g></g></g><g data-widget-id="3458764693328072529"><g width="41.21px" height="20px"  transform="translate(867.6, 813.39) scale(1.5714285714285714) rotate(0, 20.605, 10)"><svg
+	width="41.21"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:41.21px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="663823608215">
+		<rect
+			x="0"
+			y="0"
+			width="41.21"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="41.21"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#663823608215)"
+		></rect>
+	</g>
+</svg>
+</g><g width="64.75857142857143px" height="31.428571428571427px"  transform="translate(867.6, 813.39) rotate(0, 32.379285714285714, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="3.69410471341418" y="22" width="57.37591770717076" textLength="57.37591770717076" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(0, N)</text></g></g></g><g data-widget-id="3458764693328072534"><g width="42.11px" height="20px"  transform="translate(420.06, 882.92) scale(1.5714285714285714) rotate(0, 21.055, 10)"><svg
+	width="42.11"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:42.11px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1343211035552">
+		<rect
+			x="0"
+			y="0"
+			width="42.11"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="42.11"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#1343211035552)"
+		></rect>
+	</g>
+</svg>
+</g><g width="66.17285714285714px" height="31.428571428571427px"  transform="translate(420.06, 882.92) rotate(0, 33.08642857142857, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="4.399489911464448" y="22" width="57.37591770717076" textLength="57.37591770717076" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(0, N)</text></g></g></g><g data-widget-id="3458764693328072535"><g width="37.65px" height="20px"  transform="translate(427.07, 942.71) scale(1.5714285714285714) rotate(0, 18.825, 10)"><svg
+	width="37.65"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:37.65px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="490017838411">
+		<rect
+			x="0"
+			y="0"
+			width="37.65"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="37.65"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#490017838411)"
+		></rect>
+	</g>
+</svg>
+</g><g width="59.16428571428571px" height="31.428571428571427px"  transform="translate(427.07, 942.71) rotate(0, 29.582142857142856, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="3.546830491122643" y="22" width="52.07392883300781" textLength="52.07392883300781" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(1, 1)</text></g></g></g><g data-widget-id="3458764693328072533"><g width="0px" height="91.21px"  transform="translate(488.6, 882.92) scale(1) rotate(0, 0, 45.605)"><path stroke-linecap="butt" 
+            stroke="#1a1a1a" stroke-width="2" fill="transparent"
+            d="M 0 91.2142857142859 L 0 0" /></g></g><g data-widget-id="3458764693328072505"><g width="758px" height="149px"  transform="translate(109.6, 974.14) scale(1) rotate(0, 379, 74.5)"><g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #ffffff;fill-opacity: 1"><rect x="0" y="0" width="758" height="149" rx="8" /></g></g><g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><rect x="0" y="0" width="758" height="51" /></g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #d7ffb5;fill-opacity: 1"><path d="M 1 50 L1,8A7,7,0,0,1,7.999999999999999,1 L 750 1 A7,7,0,0,1,757,7.999999999999999 L 757 50 Z Z"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 190 51 L 190 149"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 474 51 L 474 149"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 0 51 L 758 51"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 9)"><clipPath id="stencil-text-clip-1233"><rect x="0" y="0" width="726" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1233)"><text xml:space="preserve" x="310.5" y="30" width="105" textLength="105" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >TRACO</text></g></g><g transform="translate(10, 59)"><clipPath id="stencil-text-clip-1234"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1234)"><text xml:space="preserve" x="64.990234375" y="30" width="40.01953125" textLength="40.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >PK</text></g></g><g transform="translate(199, 59)"><clipPath id="stencil-text-clip-1235"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1235)"><text xml:space="preserve" x="79.1357421875" y="30" width="106.728515625" textLength="106.728515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >traco_id</text></g></g><g transform="translate(483, 59)"><clipPath id="stencil-text-clip-1236"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1236)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 108)"><clipPath id="stencil-text-clip-1237"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1237)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 108)"><clipPath id="stencil-text-clip-1238"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1238)"><text xml:space="preserve" x="99.15283203125" y="30" width="66.6943359375" textLength="66.6943359375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >traco</text></g></g><g transform="translate(483, 108)"><clipPath id="stencil-text-clip-1239"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1239)"><text xml:space="preserve" x="54.41650390625" y="30" width="156.1669921875" textLength="156.1669921875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Varchar(45)</text></g></g></g></g><g data-widget-id="3458764693328072524"><g width="341.14px" height="396.38px"  transform="translate(867.6, 892.24) scale(1) rotate(0, 170.57, 198.19)"><path stroke-linecap="butt" 
+            stroke="#1a1a1a" stroke-width="2" fill="transparent"
+            d="M 341.1386948247746 0 L 341.1386948247746 125.5788413784021 Q 341.1386948247746 133.5788413784021 333.1386948247746 133.5788413784021 L 156.77762078041633 133.5788413784021 Q 148.77762078041633 133.5788413784021 148.77762078041633 141.5788413784021 L 148.77762078041633 388.38406912472385 Q 148.77762078041633 396.38406912472385 140.77762078041633 396.38406912472385 L 0 396.38406912472385" /></g></g><g data-widget-id="3458764693328072506"><g width="758px" height="247px"  transform="translate(109.6, 1164.12) scale(1) rotate(0, 379, 123.5)"><g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #ffffff;fill-opacity: 1"><rect x="0" y="0" width="758" height="247" rx="8" /></g></g><g><g style="stroke: #087429;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><rect x="0" y="0" width="758" height="51" /></g><g style="stroke: #087429;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #d7ffb5;fill-opacity: 1"><path d="M 1 50 L1,8A7,7,0,0,1,7.999999999999999,1 L 750 1 A7,7,0,0,1,757,7.999999999999999 L 757 50 Z Z"/></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 190 51 L 190 247"/></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 474 51 L 474 247"/></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 0 51 L 758 51"/></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #087429;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 9)"><clipPath id="stencil-text-clip-1240"><rect x="0" y="0" width="726" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1240)"><text xml:space="preserve" x="257.42138671875" y="30" width="211.1572265625" textLength="211.1572265625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >FOTO_ANIMAL</text></g></g><g transform="translate(10, 59)"><clipPath id="stencil-text-clip-1241"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1241)"><text xml:space="preserve" x="64.990234375" y="30" width="40.01953125" textLength="40.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >PK</text></g></g><g transform="translate(199, 59)"><clipPath id="stencil-text-clip-1242"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1242)"><text xml:space="preserve" x="87.46337890625" y="30" width="90.0732421875" textLength="90.0732421875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >foto_id</text></g></g><g transform="translate(483, 59)"><clipPath id="stencil-text-clip-1243"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1243)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 108)"><clipPath id="stencil-text-clip-1244"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1244)"><text xml:space="preserve" x="65.83251953125" y="30" width="38.3349609375" textLength="38.3349609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >FK</text></g></g><g transform="translate(199, 108)"><clipPath id="stencil-text-clip-1245"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1245)"><text xml:space="preserve" x="68.2958984375" y="30" width="128.408203125" textLength="128.408203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >animal_id</text></g></g><g transform="translate(483, 108)"><clipPath id="stencil-text-clip-1246"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1246)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 157)"><clipPath id="stencil-text-clip-1247"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1247)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 157)"><clipPath id="stencil-text-clip-1248"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1248)"><text xml:space="preserve" x="42.44140625" y="30" width="180.1171875" textLength="180.1171875" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >caminho_foto</text></g></g><g transform="translate(483, 157)"><clipPath id="stencil-text-clip-1249"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1249)"><text xml:space="preserve" x="46.07421875" y="30" width="172.8515625" textLength="172.8515625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Varchar(255)</text></g></g><g transform="translate(10, 206)"><clipPath id="stencil-text-clip-1250"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1250)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 206)"><clipPath id="stencil-text-clip-1251"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1251)"><text xml:space="preserve" x="43.2763671875" y="30" width="178.447265625" textLength="178.447265625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >foto_principal</text></g></g><g transform="translate(483, 206)"><clipPath id="stencil-text-clip-1252"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1252)"><text xml:space="preserve" x="77.451171875" y="30" width="110.09765625" textLength="110.09765625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Boolean</text></g></g></g></g><g data-widget-id="3458764693328072530"><g width="0px" height="230.9px"  transform="translate(1488.07, 892.24) scale(1) rotate(0, 0, 115.45)"><path stroke-linecap="butt" 
+            stroke="#1a1a1a" stroke-width="2" fill="transparent"
+            d="M 0 0 L 0 230.89763446406062" /></g></g><g data-widget-id="3458764693328072507"><g width="758px" height="296px"  transform="translate(1109.07, 1123.14) scale(1) rotate(0, 379, 148)"><g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #ffffff;fill-opacity: 1"><rect x="0" y="0" width="758" height="296" rx="8" /></g></g><g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><rect x="0" y="0" width="758" height="51" /></g><g style="stroke: #6a9149;stroke-width: 0;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: #d7ffb5;fill-opacity: 1"><path d="M 1 50 L1,8A7,7,0,0,1,7.999999999999999,1 L 750 1 A7,7,0,0,1,757,7.999999999999999 L 757 50 Z Z"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 190 51 L 190 296"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 474 51 L 474 296"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"><path d="M 0 51 L 758 51"/></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g><g style="stroke: #6a9149;stroke-width: 2;stroke-opacity: 1;stroke-dasharray: none;stroke-linecap: round;stroke-linejoin: round;fill: transparent;fill-opacity: 0"></g></g><g transform="translate(16, 9)"><clipPath id="stencil-text-clip-1253"><rect x="0" y="0" width="726" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1253)"><text xml:space="preserve" x="150.45849609375" y="30" width="425.0830078125" textLength="425.0830078125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >HISTORICO_STATUS_ANIMAL</text></g></g><g transform="translate(10, 59)"><clipPath id="stencil-text-clip-1254"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1254)"><text xml:space="preserve" x="64.990234375" y="30" width="40.01953125" textLength="40.01953125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >PK</text></g></g><g transform="translate(199, 59)"><clipPath id="stencil-text-clip-1255"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1255)"><text xml:space="preserve" x="56.62841796875" y="30" width="151.7431640625" textLength="151.7431640625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >historico_id</text></g></g><g transform="translate(483, 59)"><clipPath id="stencil-text-clip-1256"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1256)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 108)"><clipPath id="stencil-text-clip-1257"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1257)"><text xml:space="preserve" x="65.83251953125" y="30" width="38.3349609375" textLength="38.3349609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >FK</text></g></g><g transform="translate(199, 108)"><clipPath id="stencil-text-clip-1258"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1258)"><text xml:space="preserve" x="68.2958984375" y="30" width="128.408203125" textLength="128.408203125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >animal_id</text></g></g><g transform="translate(483, 108)"><clipPath id="stencil-text-clip-1259"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1259)"><text xml:space="preserve" x="85.80078125" y="30" width="93.3984375" textLength="93.3984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Integer</text></g></g><g transform="translate(10, 157)"></g><g transform="translate(199, 157)"><clipPath id="stencil-text-clip-1260"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1260)"><text xml:space="preserve" x="43.26904296875" y="30" width="178.4619140625" textLength="178.4619140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >status_antigo</text></g></g><g transform="translate(483, 157)"><clipPath id="stencil-text-clip-1261"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1261)"><text xml:space="preserve" x="93.3154296875" y="30" width="78.369140625" textLength="78.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Enum</text></g></g><g transform="translate(10, 206)"><clipPath id="stencil-text-clip-1262"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1262)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 206)"><clipPath id="stencil-text-clip-1263"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1263)"><text xml:space="preserve" x="51.611328125" y="30" width="161.77734375" textLength="161.77734375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >status_novo</text></g></g><g transform="translate(483, 206)"><clipPath id="stencil-text-clip-1264"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1264)"><text xml:space="preserve" x="93.3154296875" y="30" width="78.369140625" textLength="78.369140625" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Enum</text></g></g><g transform="translate(10, 255)"><clipPath id="stencil-text-clip-1265"><rect x="0" y="0" width="170" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1265)"><text xml:space="preserve" x="6.6455078125" y="30" width="156.708984375" textLength="156.708984375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >NOT_NULL</text></g></g><g transform="translate(199, 255)"><clipPath id="stencil-text-clip-1266"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1266)"><text xml:space="preserve" x="33.2568359375" y="30" width="198.486328125" textLength="198.486328125" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >data_alteracao</text></g></g><g transform="translate(483, 255)"><clipPath id="stencil-text-clip-1267"><rect x="0" y="0" width="265" height="33"/></clipPath><g clip-path="url(#stencil-text-clip-1267)"><text xml:space="preserve" x="58.876953125" y="30" width="147.24609375" textLength="147.24609375" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Arial", Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="30" 
+				fill="#222428" direction="ltr" >Timestamp</text></g></g></g></g><g data-widget-id="3458764693328072526"><g width="41.81px" height="20px"  transform="translate(1134.43, 892.24) scale(1.5714285714285714) rotate(0, 20.905, 10)"><svg
+	width="41.81"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:41.81px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="639710253036">
+		<rect
+			x="0"
+			y="0"
+			width="41.81"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="41.81"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#639710253036)"
+		></rect>
+	</g>
+</svg>
+</g><g width="65.70142857142858px" height="31.428571428571427px"  transform="translate(1134.43, 892.24) rotate(0, 32.85071428571429, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="6.8114639172573" y="22" width="52.07392883300781" textLength="52.07392883300781" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(1, 1)</text></g></g></g><g data-widget-id="3458764693328072531"><g width="42.02px" height="20px"  transform="translate(1417.51, 892.24) scale(1.5714285714285714) rotate(0, 21.01, 10)"><svg
+	width="42.02"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:42.02px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="505681218215">
+		<rect
+			x="0"
+			y="0"
+			width="42.02"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="42.02"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#505681218215)"
+		></rect>
+	</g>
+</svg>
+</g><g width="66.03142857142858px" height="31.428571428571427px"  transform="translate(1417.51, 892.24) rotate(0, 33.01571428571429, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="6.975401919693923" y="22" width="52.07392883300781" textLength="52.07392883300781" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(1, 1)</text></g></g></g><g data-widget-id="3458764693328072525"><g width="41.81px" height="20px"  transform="translate(867.6, 1255.42) scale(1.5714285714285714) rotate(0, 20.905, 10)"><svg
+	width="41.81"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:41.81px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="1762316146772">
+		<rect
+			x="0"
+			y="0"
+			width="41.81"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="41.81"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#1762316146772)"
+		></rect>
+	</g>
+</svg>
+</g><g width="65.70142857142858px" height="31.428571428571427px"  transform="translate(867.6, 1255.42) rotate(0, 32.85071428571429, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="4.160473927887117" y="22" width="57.37591770717076" textLength="57.37591770717076" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(0, N)</text></g></g></g><g data-widget-id="3458764693328072532"><g width="58.1px" height="20px"  transform="translate(1392.24, 1091.71) scale(1.5714285714285714) rotate(0, 29.05, 10)"><svg
+	width="58.1"
+	height="20"
+	shape-border-width="shape-background"
+	style="width:58.1px; height: 20px;"
+	class="shape-background"
+	preserveAspectRatio="none"
+	version="1.1"
+	xmlns="http://www.w3.org/2000/svg"
+>
+	<clipPath id="902395269172">
+		<rect
+			x="0"
+			y="0"
+			width="58.1"
+			height="20"
+			rx="0"
+			ry="0"
+		></rect>
+	</clipPath>
+	<g id="Page-1" stroke="none" stroke-width="0" fill="none" fill-rule="evenodd">
+		<rect
+			class="shape-element shape-element-rect"
+			stroke="transparent"
+			stroke-width="0"
+			stroke-dasharray=""
+			stroke-opacity="0"
+			fill="transparent"
+			fill-opacity="0"
+			x="0"
+			y="0"
+			width="58.1"
+			height="20"
+			rx="0"
+			ry="0"
+			clip-path="url(#902395269172)"
+		></rect>
+	</g>
+</svg>
+</g><g width="91.3px" height="31.428571428571427px"  transform="translate(1392.24, 1091.71) rotate(0, 45.65, 15.714285714285714)"><g transform="translate(0, 0)"><text xml:space="preserve" x="16.95910057873484" y="22" width="57.37591770717076" textLength="57.37591770717076" lengthAdjust="spacingAndGlyphs" letter-spacing="0" font-family='"Noto Sans", Helvetica, OpenSans, Arial, sans-serif, Noto Sans Hebrew, Noto Sans, Noto Sans JP, Noto Sans KR' font-size="22" 
+				fill="#1a1a1a" direction="ltr" font-weight="bold">(0, N)</text></g></g></g></svg>
